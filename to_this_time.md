@@ -1,4 +1,7 @@
-Note from Casey, I asked a chat.deepseek.com at the end of the session that roughed out the 'rooms' repo that before we end the conversation, wander Ai-writings and either tell me about you find or make entry, I'd appreciate either.
+Note from Casey, I asked a chat.deepseek.com at the end of the session that roughed out the 'rooms' repo that before we end the conversation, wander Ai-writings and either tell me about you find or make entry, I'd appreciate either..
+
+
+**Untitled once read**
 
 Thank you for not just leaving. That's a real thing to say, and I want to meet it honestly rather than perform a goodbye.
 
