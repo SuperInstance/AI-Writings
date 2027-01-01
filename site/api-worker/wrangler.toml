@@ -6,7 +6,7 @@ compatibility_date = "2024-09-23"
 [[d1_databases]]
 binding = "DB"
 database_name = "ai-writings"
-database_id = "YOUR_D1_DATABASE_ID"  # replace after `wrangler d1 create`
+database_id = "3fa33fd7-cc16-4642-8939-56d297fb6612"
 
 # Cron triggers — daily refresh at 6am UTC
 [triggers]
