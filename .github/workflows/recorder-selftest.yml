@@ -23,6 +23,9 @@ on:
       - '.github/workflows/recorder-selftest.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   selftest:
     runs-on: ubuntu-latest

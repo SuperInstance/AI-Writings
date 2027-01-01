@@ -5,6 +5,9 @@ on:
     tags:
       - 'jev-client-v*'
 
+permissions:
+  contents: read
+
 jobs:
   publish:
     runs-on: ubuntu-latest
