@@ -25,6 +25,9 @@ on:
       - "situations/dispatch-ledger.csv"
       - "labs/situation-recorder/**"
       - ".github/workflows/corpus.yml"
+permissions:
+  contents: read
+
 jobs:
   verify:
     runs-on: ubuntu-latest

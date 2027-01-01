@@ -5,6 +5,9 @@ on:
     tags:
       - 'jev-core-v*'
 
+permissions:
+  contents: write  # publish-crates tags the repository [katyo/publish-crates]
+
 jobs:
   publish:
     runs-on: ubuntu-latest
